@@ -1,0 +1,51 @@
+h1{
+    font-family: Ubuntu;
+}
+
+.ubuntu-light {
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+#amit{
+    font-size: 100px;
+}
+
+#anu{
+    font-style: italic;
+    font-variant: small-caps;
+    line-height: 2;
+    letter-spacing: 3px;
+    word-spacing: 30px;
+}
+
+p{
+    font-size: 50px;
+    font-weight: 900;
+    text-shadow: -1px -1px 5px red ;
+    letter-spacing: 4px;
+}
+
+#shivi{
+    text-align: center;
+    border: 1px solid red;
+    display: inline;
+}
+
+span{
+    text-align: center;
+    border: 1px dashed black;
+    display: block;
+    /* text-decoration: underline dashed;
+    text-decoration: line-through;
+    text-transform: capitalize;
+    text-transform: lowercase;
+    text-transform: uppercase; */
+
+    text-indent:50px;
+}
+
+#color{
+    color: #0000ff;
+}

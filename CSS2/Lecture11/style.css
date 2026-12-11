@@ -1,0 +1,54 @@
+/* h1{
+    color: white;
+    background-color: black; */
+/* } */
+
+#wrapper{
+    /* linear gradient */
+    /* background: linear-gradient(to right, red, blue);
+    background: linear-gradient(46deg, red, blue); */
+
+    /* radial gradient */
+    /* background: radial-gradient(red, green); */
+
+/* background-image: conic-gradient(red, green, blue); */
+height: 500px;
+
+/* background-image: url(https://images.pexels.com/photos/31256342/pexels-photo-31256342.jpeg?cs=srgb&dl=pexels-optical-chemist-340351297-31256342.jpg&fm=jpg);
+background-repeat: no-repeat;
+
+border: 1px solid black;
+background-size: contain; */
+
+border: 3px solid blue;
+padding: 59px;
+}
+
+p{
+    border: 1px solid red;
+    /* padding: 40px; */
+    /* padding-left: 40px; */
+    /* padding: top right bottom left; */
+    padding: 0 0 0 40px;
+}
+
+.red-border{
+     border: 2px solid red;
+}
+
+#daisy{
+   
+    margin: auto;
+    text-align: center;
+}
+
+#amit{
+   
+    width: 100px;
+    margin: auto;
+    margin-top: 3px;
+}
+
+span{
+    border: 1px solid red;
+}

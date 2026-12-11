@@ -1,0 +1,23 @@
+/* span{
+    color: rgb(219, 22, 22);
+}
+
+h1,li{
+    color: aqua;
+}
+
+.Amit{
+    color: brown;
+} */
+
+/* div>p{
+    color: blue;
+} */
+
+/* a + p{
+    color: red;
+} */
+
+a ~ p {
+    color: aqua;
+}
