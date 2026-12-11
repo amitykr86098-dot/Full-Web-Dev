@@ -1,0 +1,174 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --bg: #090d18;
+    --surface: #111827;
+    --text: #f5f7fb;
+    --muted: #9aa8bd;
+    --accent: #ffb547;
+    --border: rgba(255,255,255,.09);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    background:
+        radial-gradient(ellipse at top left, #302719, transparent 35%),
+        var(--bg);
+}
+
+.topbar {
+    width: min(1160px, 92%);
+    min-height: 80px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    color: white;
+    font: 800 1.4rem 'Manrope', sans-serif;
+    text-decoration: none;
+}
+
+.brand-accent {
+    color: var(--accent);
+}
+
+.back-link {
+    color: var(--muted);
+    text-decoration: none;
+}
+
+.back-link:hover {
+    color: var(--accent);
+}
+
+.page-shell {
+    width: min(1080px, 92%);
+    margin: auto;
+    padding: 55px 0;
+}
+
+.eyebrow {
+    color: var(--accent);
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+h1 {
+    font: 800 clamp(2rem, 5vw, 3.2rem) 'Manrope', sans-serif;
+}
+
+h1 span {
+    color: var(--accent);
+}
+
+.page-subtitle {
+    color: var(--muted);
+}
+
+.movie-detail {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 40px;
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    background: linear-gradient(145deg, #151f31, #0d1421);
+    box-shadow: 0 24px 70px rgba(0,0,0,.3);
+}
+
+.movie-detail img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.movie-detail h2 {
+    font: 800 2rem 'Manrope', sans-serif;
+}
+
+.movie-detail p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.movie-detail section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.movie-detail section p {
+    padding: 8px 12px;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    background: rgba(255,255,255,.05);
+    font-size: 13px;
+}
+
+.movie-detail h3 {
+    color: var(--text);
+    margin-top: 25px;
+}
+
+.loading-card {
+    min-height: 220px;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    color: var(--muted);
+}
+
+.loader {
+    width: 35px;
+    height: 35px;
+    border: 3px solid #333;
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin .8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.site-footer {
+    padding: 25px;
+    text-align: center;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+}
+
+@media (max-width: 760px) {
+    .movie-detail {
+        grid-template-columns: 1fr;
+    }
+
+    .movie-detail img {
+        width: min(100%, 300px);
+        margin: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-shell {
+        padding: 35px 0;
+    }
+
+    .movie-detail {
+        padding: 18px;
+    }
+}
